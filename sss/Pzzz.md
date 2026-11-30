@@ -193,3 +193,9 @@ v_0 &= \sqrt{2gR_E^2 \left( \frac{1}{s_0} - \frac{1}{h} \right)}
 $$
 $$\int^{\pi/4}_{-\pi/4}\frac{x\sin x}{\sqrt[x] e+1}dx$$
 $$\sqrt 2\int\frac{u^2\sqrt{1+u^2}}{1-u^4}du$$
+En un cuadrilátero convexo ABCD sentido horario, E es un punto del interior y F es un punto medio de $\overline{AB}$ tal que AFED es un cuadrilátero convexo, $\overrightarrow{EF}$ 
+
+$\mathcal{P}$ es una parábola con foco $F$, vértice $V=(-14,0)$, eje focal $L_E$ de pendiente negativa y $ABC$ es un triángulo de sentido horario, tal que $C\in\mathcal P$ y la prolongación de $\overline {AB}$ interseca a $\mathcal P$ en $P$ de manera que $|\overline{PB}|=|\overline{BC}|$ y $2m\angle DBC+m\angle CBA=180°$. $L=\lbrace(6,0)+t(-2,1)\rbrace$ es una recta que interseca al eje $Y$ en $D$. Si $P$ es un punto de la prolongación de $\overline{CD}$ y $Q=(26,0)$ es un punto de $\mathcal P$, entonces halle la distancia de $F$ a $C$. 
+
+$$X \equiv Y \pmod{Z} \iff X - Y \equiv 0 \pmod{Z}
+$$ 

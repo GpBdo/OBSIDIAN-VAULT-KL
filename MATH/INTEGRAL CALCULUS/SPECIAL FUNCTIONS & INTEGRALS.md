@@ -1,6 +1,6 @@
 # SPECIAL FUNCTIONS
 ## Gamma function $\Gamma(x)$
-$$\Gamma(z)=\int^\infty_0e^{-t}t^{z-1}\,\mathrm dt$$
+$$\Gamma(z):=\int^\infty_0e^{-t}t^{z-1}\,\mathrm dt$$
 $$\text{Dom}(\Gamma)=\lbrace z\in\mathbb C\mid z\notin\lbrace0,-1,-2,\ldots\rbrace\rbrace$$
 **Properties:**
 - $\Gamma(n+1)=n!$

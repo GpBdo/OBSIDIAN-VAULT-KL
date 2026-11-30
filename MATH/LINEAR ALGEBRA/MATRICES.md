@@ -13,7 +13,7 @@ Let the matrices $A_{m\times n}$ and $B_{m\times n}$, then the sum of the matric
 $$C=A+B$$
 Where $C$ is the matrix $C_{m\times n}$ and $(C)_{ij}=(A)_{ij}+(B)_{ij}$.
 ## Scalar multiplication
-Let the matrix $A_{m\times n}$ and a escalar $\lambda\in\mathbb F$, then the scalar multiplication of the matrix is:
+Let the matrix $A_{m\times n}$ and a scalar $\lambda\in\mathbb F$, then the scalar multiplication of the matrix is:
 $$B=\lambda A$$
 Where $B$ is the matrix $B_{m\times n}$ and $(B)_{ij}=\lambda(A)_{ij}$.
 ## Product

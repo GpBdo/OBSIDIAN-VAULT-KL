@@ -3,5 +3,6 @@
   "theme": "obsidian",
   "baseFontSizeAction": true,
   "baseFontSize": 28,
-  "textFontFamily": "Cambria Math"
+  "textFontFamily": "Cambria Math",
+  "showRibbon": true
 }

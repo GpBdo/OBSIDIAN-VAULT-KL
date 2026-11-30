@@ -7,4 +7,4 @@ El movimiento de un fluido queda determinado si se conoce la cinemática para ca
 # Descripción Euleriana
 Observar el movimiento del fluido en una posición fija $\vec r$ y ver como cambia en cada instante $t>t_0$. La velocidad de la partícula fluida que está en la posición observada $\vec r$ es:
 $$\vec v=\vec v(\vec r,t)$$
-Donde $\vec v$ es el campo de velocidad del fluido
+Donde $\vec v$ es el campo de velocidades del fluido.

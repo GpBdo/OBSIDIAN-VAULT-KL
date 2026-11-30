@@ -5,7 +5,6 @@ $$\vec F_{s}=-k\vec x$$
 **Donde:**
 - $k$: Constante elástica del resorte. (Caso muy simplificado—en general, un tensor de rigidez)
 - $\vec x$: Desplazamiento desde la posición de equilibrio de un extremo del resorte.
-##
 # Fuerzas no conservativas
 ## Fricción
 La fuerza fricción cinética que experimenta un cuerpo durante su movimiento es:
