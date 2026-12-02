@@ -2,5 +2,7 @@
   "latex-autocomplete-customizable",
   "github-sync",
   "obsidian-tikzjax",
-  "obsidian-excalidraw-plugin"
+  "obsidian-excalidraw-plugin",
+  "dataview",
+  "obsidian-tracker"
 ]
