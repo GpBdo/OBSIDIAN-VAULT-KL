@@ -22,7 +22,7 @@ Where $\hat n=\hat T\times\hat B$
 Let a function $F:\mathbb R^3\to\mathbb R^3$ , then the flux of the vectorial field over a surface $S$ is:
 $$\Phi=\iint_S\vec F\cdot\mathrm d\vec S$$
 **Interpretation:**
-Indicates how much quantity of a vector field goes throughout a determined surface $S$. 
+Indicates how much quantity of a vector field goes throughout a determined surface $S$
 
 ---
 # Fundamental theorem of line integrals

@@ -13,7 +13,6 @@ $$
 The gradient of the function $f$ at a point $a$ is a vector pointing in the direction of maximum increase of the function near $a$.
 
 ---
-
 ## Directional Derivative Theorem
 Let a differentiable function $f:D\subseteq\mathbb{R}^n\to\mathbb{R}$, then:
 $$D_\vec{u}f(a)=\nabla f(a)\cdot\vec{u}$$
