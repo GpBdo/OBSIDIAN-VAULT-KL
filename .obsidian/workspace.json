@@ -4,39 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "562defe200cd6aeb",
+        "id": "a170f35a997238e1",
         "type": "tabs",
         "children": [
           {
-            "id": "ac08239d04162261",
+            "id": "1fcb2b3a0417d3f6",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "TRABAJOS/PREINFORME - Laboratorio 4 FÍSICA.md",
+                "file": "KNOWLEDGE/MATEMÁTICA DISCRETA/NOTES ABOUT AUTOMATAS.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "PREINFORME - Laboratorio 4 FÍSICA"
-            }
-          },
-          {
-            "id": "b09878f37072c963",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "TRABAJOS/PREINFORME - Laboratorio 5 FÍSICA.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "PREINFORME - Laboratorio 5 FÍSICA"
+              "title": "NOTES ABOUT AUTOMATAS"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -225,13 +210,17 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "b09878f37072c963",
+  "active": "1fcb2b3a0417d3f6",
   "lastOpenFiles": [
+    "KNOWLEDGE/MATEMÁTICA DISCRETA/ESTRUCTURAS DISCRETAS.md",
+    "CPU REGISTER.md",
+    "KNOWLEDGE/CPU",
+    "sss/Pzzz.md",
+    "KNOWLEDGE/FÍSICA/MECÁNICA DE FLUIDOS/ESTRUCTURA AUXILIAR/PRINCIPIOS.md",
     "TRABAJOS/PREINFORME - Laboratorio 4 FÍSICA.md",
     "TRABAJOS/PREINFORME - Laboratorio 5 FÍSICA.md",
     "KNOWLEDGE/FÍSICA/TERMODINÁMICA/CALORIMETRÍA.md",
     "KNOWLEDGE/FÍSICA/TERMODINÁMICA/CALOR.md",
-    "KNOWLEDGE/FÍSICA/MECÁNICA DE FLUIDOS/ESTRUCTURA AUXILIAR/PRINCIPIOS.md",
     "KNOWLEDGE/MATH/VECTORIAL CALCULUS/GRADIENT.md",
     "KNOWLEDGE/MATH/VECTORIAL CALCULUS/DIFFERENTIATION.md",
     "KNOWLEDGE/MATH/LINEAR ALGEBRA/FUNDAMENTS OF LINEAR ALGEBRA.md",
@@ -250,9 +239,6 @@
     "KNOWLEDGE/MATH/LINEAR ALGEBRA/TENSORS.md",
     "KNOWLEDGE/MATH/LINEAR ALGEBRA/MATRICES.md",
     "KNOWLEDGE/MATH/LINEAR ALGEBRA/NULL SPACES.md",
-    "KNOWLEDGE/MATH/LINEAR ALGEBRA/LINEAR MAPS.md",
-    "KNOWLEDGE/MATH/LINEAR ALGEBRA/DIMENSION.md",
-    "KNOWLEDGE/MATH/LINEAR ALGEBRA/SPAN AND INDEPENDENCE.md",
     "KNOWLEDGE/FÍSICA/TERMODINÁMICA",
     "GYM/EXERCISES/LOWER",
     "GYM/EXERCISES/UPPER",
@@ -264,7 +250,6 @@
     "Pasted Image 20261016003951_863.png",
     "TRABAJOS",
     "KNOWLEDGE/FÍSICA/MECÁNICA DE FLUIDOS/ESTRUCTURA AUXILIAR",
-    "KNOWLEDGE/FÍSICA/MECÁNICA CLÁSICA/MECÁNICA NEWTONIANA/DINÁMICA/DINÁMICA DE CUERPOS RÍGIDOS",
     "Excalidraw/Pasted Image 20260915223217_965.png",
     "Excalidraw/Pasted Image 20260915222237_664.png",
     "Excalidraw/Pasted Image 20260915225050_537.png",
