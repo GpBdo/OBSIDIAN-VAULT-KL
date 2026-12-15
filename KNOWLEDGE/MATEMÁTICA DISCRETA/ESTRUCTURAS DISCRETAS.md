@@ -1,6 +1,6 @@
 # Estructura discreta
 **Definición.** Es una tupla de un conjunto discreto, relaciones y funciones sobre el mismo conjunto discreto
-$$\mathcal M=(D,R_1,\ldots,R_n,f_ 1,\ldots f_m)$$
+$$\mathcal M=(D_1,\ldots,D_n,R_1,\ldots,R_m,f_ 1,\ldots f_p)$$
 
 ---
 ## Propiedades de estructuras discretas según operaciones
